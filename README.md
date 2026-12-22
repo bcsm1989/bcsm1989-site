@@ -63,7 +63,7 @@ Logo editing used the built-in Imagegen tool. Final prompt: Recolor only the exa
 4. Test the Thai and English layout and all links in desktop Safari/Chrome and iOS/Android. Test the supplied exact Google Maps place and the embedded map on target devices.
 5. Confirm the current app link, charger operating status, tariffs, power and opening hours before adding them. The 08:00–20:00 hours shown are support hours only.
 
-Fonts use Google Fonts (Manrope and Noto Sans Thai), with system fallbacks. The location page embeds Google Maps. The website adds no first-party analytics, form submissions or live charging API. Switching language stores only the selected language in the visitor's browser. Account deletion is requested through the existing app/email process; the website itself does not delete accounts.
+Fonts are self-hosted in `dist/assets/fonts/` (Sora for Latin and digits, IBM Plex Sans Thai for Thai; both OFL) because the CSP only allows fonts from this site, with system fallbacks. The location page embeds Google Maps. The website adds no first-party analytics, form submissions or live charging API. Switching language stores only the selected language in the visitor's browser. Account deletion is requested through the existing app/email process; the website itself does not delete accounts.
 
 ## Validation
 
