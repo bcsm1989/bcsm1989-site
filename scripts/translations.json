@@ -137,18 +137,6 @@
    "zh": "咖啡与生活服务",
    "ja": "カフェと日常のサービス"
   },
-  "A little care for your car.": {
-   "zh": "给爱车一点呵护。",
-   "ja": "愛車にもひと手間を。"
-  },
-  "A dedicated car wash area for a fresher start to your next journey.": {
-   "zh": "专属洗车区，让您焕然一新地踏上下一段旅程。",
-   "ja": "専用の洗車エリアで、すっきりと次の行程へ。"
-  },
-  "See car care": {
-   "zh": "查看汽车护理",
-   "ja": "洗車サービスを見る"
-  },
   "Oil change service within the station. Contact the service team for details.": {
    "zh": "站内提供机油更换服务，详情请咨询服务人员。",
    "ja": "敷地内でオイル交換を行っています。詳しくはサービススタッフにお問い合わせください。"
@@ -220,10 +208,6 @@
   "Where is the station and what is nearby?": {
    "zh": "充电站在哪里？附近有什么？",
    "ja": "場所と周辺施設は？"
-  },
-  "The project is at Shell Khlong Rang on Route 304, Si Maha Phot, Prachin Buri. The area includes The Brewtanist, Otteri WASH & DRY, car wash services and Shell Helix Oilchange+. See <a href=\"/location/\">directions</a> and check individual service hours before visiting.": {
-   "zh": "项目位于巴真武里府西玛哈坡县304号公路旁的 Shell Khlong Rang 加油站。站内有 The Brewtanist、Otteri WASH & DRY、洗车服务以及 Shell Helix Oilchange+。请查看<a href=\"/location/\">交通位置</a>，并在前往前确认各项服务的营业时间。",
-   "ja": "プラーチーンブリー県シーマハーポート郡、国道304号線沿いのShell Khlong Rangにあります。敷地内にはThe Brewtanist、Otteri WASH & DRY、洗車サービス、Shell Helix Oilchange+があります。<a href=\"/location/\">アクセス</a>をご覧のうえ、各サービスの営業時間をご確認ください。"
   },
   "Talk to us before your next trip.": {
    "zh": "出发前，先和我们聊聊。",
@@ -372,10 +356,6 @@
   "Station surroundings": {
    "zh": "站点周边",
    "ja": "周辺の施設"
-  },
-  "Explore the café, laundry, car wash and oil change centre in the station area.": {
-   "zh": "了解站内的咖啡馆、洗衣店、洗车及机油更换中心。",
-   "ja": "敷地内のカフェ、ランドリー、洗車、オイル交換センターをご紹介します。"
   },
   "View station photographs": {
    "zh": "查看实景照片",
@@ -557,10 +537,6 @@
    "zh": "加油站",
    "ja": "ステーション"
   },
-  "Car wash area": {
-   "zh": "洗车区",
-   "ja": "洗車エリア"
-  },
   "Shell Helix Oilchange+": {
    "zh": "Shell Helix Oilchange+",
    "ja": "Shell Helix Oilchange+"
@@ -572,14 +548,6 @@
   "A wider view": {
    "zh": "更广的视角",
    "ja": "ワイドビュー"
-  },
-  "Service area & greenery": {
-   "zh": "服务区与绿植",
-   "ja": "サービスエリアと緑"
-  },
-  "Service building frontage": {
-   "zh": "服务楼正面",
-   "ja": "サービス棟の正面"
   },
   "A place to pause.": {
    "zh": "歇脚的好地方。",
@@ -609,10 +577,6 @@
    "zh": "为下一段旅程做好准备。",
    "ja": "次の行程への準備を。"
   },
-  "The station area includes car wash services and Shell Helix Oilchange+. Please check service hours and availability before your visit.": {
-   "zh": "站内设有洗车服务和 Shell Helix Oilchange+。前往前请确认服务时间与排队情况。",
-   "ja": "敷地内には洗車サービスとShell Helix Oilchange+があります。ご来店前に営業時間と空き状況をご確認ください。"
-  },
   "A look around.": {
    "zh": "四处看看。",
    "ja": "施設をひと巡り"
@@ -633,10 +597,6 @@
    "zh": "咖啡与商店",
    "ja": "カフェ・ショップ"
   },
-  "Car care": {
-   "zh": "汽车护理",
-   "ja": "カーケア"
-  },
   "Station forecourt and Shell canopy": {
    "zh": "加油站前场与 Shell 顶棚",
    "ja": "フォアコートとShellのキャノピー"
@@ -644,10 +604,6 @@
   "Shops and a place to pause": {
    "zh": "商店与休憩空间",
    "ja": "ショップと休憩スペース"
-  },
-  "Car care within the station": {
-   "zh": "站内汽车护理",
-   "ja": "敷地内のカーケア"
   },
   "Oil change service centre": {
    "zh": "机油更换服务中心",
@@ -660,14 +616,6 @@
   "Panoramic view of the forecourt": {
    "zh": "前场全景",
    "ja": "フォアコートのパノラマ"
-  },
-  "A broader view of the car care area": {
-   "zh": "汽车护理区全景",
-   "ja": "カーケアエリアの広角写真"
-  },
-  "View from the forecourt": {
-   "zh": "从前场看过去",
-   "ja": "フォアコートからの眺め"
   },
   "Your stop at Khlong Rang.": {
    "zh": "Khlong Rang，您的途中驿站。",
@@ -1252,6 +1200,22 @@
   "EverFlo customer website": {
    "zh": "EverFlo 客户网站",
    "ja": "EverFlo お客様向けサイト"
+  },
+  "The project is at Shell Khlong Rang on Route 304, Si Maha Phot, Prachin Buri. The area includes The Brewtanist, Otteri WASH & DRY and Shell Helix Oilchange+. See <a href=\"/location/\">directions</a> and check individual service hours before visiting.": {
+   "zh": "项目位于巴真武里府西玛哈坡县304号公路旁的 Shell Khlong Rang 加油站。站内有 The Brewtanist、Otteri WASH & DRY以及 Shell Helix Oilchange+。请查看<a href=\"/location/\">交通位置</a>，并在前往前确认各项服务的营业时间。",
+   "ja": "プラーチーンブリー県シーマハーポート郡、国道304号線沿いのShell Khlong Rangにあります。敷地内にはThe Brewtanist、Otteri WASH & DRY、Shell Helix Oilchange+があります。<a href=\"/location/\">アクセス</a>をご覧のうえ、各サービスの営業時間をご確認ください。"
+  },
+  "Explore the café, laundry and oil change centre in the station area.": {
+   "zh": "了解站内的咖啡馆、洗衣店及机油更换中心。",
+   "ja": "敷地内のカフェ、ランドリー、オイル交換センターをご紹介します。"
+  },
+  "Shell Helix Oilchange+ is in the station area. Please check service hours and availability before your visit.": {
+   "zh": "站内设有 Shell Helix Oilchange+ 机油更换中心。前往前请确认服务时间与排队情况。",
+   "ja": "敷地内にShell Helix Oilchange+があります。ご来店前に営業時間と空き状況をご確認ください。"
+  },
+  "Vehicle service": {
+   "zh": "车辆服务",
+   "ja": "車両サービス"
   }
  },
  "titles": {

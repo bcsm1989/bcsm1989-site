@@ -34,12 +34,9 @@ All four original routes remain available. Privacy and account deletion page bod
 | --- | --- | --- |
 | IMG_6480.jpeg | station-main.jpg | Home hero and station gallery |
 | IMG_6475.jpeg | cafe-and-shops.jpg | Home services, charging breaks, around page |
-| IMG_6483.jpeg | car-care.jpg | Home car care and around page |
 | IMG_6470.jpeg | oil-change.jpg | Home vehicle service and around page |
 | IMG_6468.jpeg | station-panorama.jpg | Around page panorama, location and gallery |
 | IMG_6466(1).jpeg | station-arrival.jpg | Home location and directions page |
-| IMG_6482.jpeg | car-care-wide.jpg | Gallery, alternate wide service view |
-| IMG_6471.jpeg | car-care-front.jpg | Gallery, service building front view |
 | IMG_6484.jpeg | logo-earth.png | Reference for recolored B mark in header and footer |
 | IMG_6485.jpeg | Reference only | Existing BCSM 1989 wordmark and brand context |
 

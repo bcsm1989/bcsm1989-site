@@ -68,3 +68,4 @@ html[lang=zh] .eyebrow,html[lang=ja] .eyebrow{letter-spacing:.1em}
 .lang-menu button[aria-current=true]{font-weight:700;background:var(--sand)}
 .lang-menu button[aria-current=true]:after{content:' ✓';color:var(--ochre)}
 @media(max-width:540px){.lang-button{font-size:11px;letter-spacing:.04em;min-width:0}.lang-button .icon{width:15px;height:15px}}
+@media(min-width:541px){.service-grid.two{grid-template-columns:1fr 1fr}.service-grid.two .service-card:first-child{display:block;grid-column:auto;margin-bottom:0}.service-grid.two .service-card:first-child .index{margin-top:21px}}
