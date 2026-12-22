@@ -42,7 +42,7 @@ All four original routes remain available. Privacy and account deletion page bod
 
 Original photographs are copied without alteration. Display cropping uses CSS. No photograph is represented as an EV charger installation. The lightning illustration is a decorative SVG, not an equipment rendering.
 
-The supplied 28 September 2026 preliminary concept PDF by Mind Architects provided embedded rendering assets extracted without changing their pixels: page 14 (`ev-day.jpeg`) for the home hero and charging page; page 15 (`ev-evening.jpeg`) for the evening toggle; page 18 (`ev-truck.jpeg`) for the fleet concept; page 17 (`ev-angle.jpeg`) is available as an alternate angle. Every displayed rendering is labelled as a project visualisation and has a designer credit. The PDF contains multiple layout alternatives, so no turning-path drawing is presented as a final operating route.
+`station-render.jpg` (home hero and charging page) is the newer station rendering supplied by the owner on 22 December 2026. Its rooftop sign was replaced with the EverFlo logo by Tobo; the building is unchanged. It replaces the earlier `ev-*.jpeg` concept renderings, which showed a superseded design. Every displayed rendering is labelled as a project visualisation and has a designer credit.
 
 The user-supplied map link is `https://maps.app.goo.gl/R7ZDGiL1ck6afbDa6?g_st=ic`. Its redirect identifies the station as Google Maps feature ID `0x311cf13ed173b15b:0xe33bedbc05fd49f9`, CID `16373942262045690361`. The Google embed returned HTTP 200 and station address `78 Moo 4, Krok Sombun, Si Maha Phot, Prachin Buri 25140`, with coordinates `13.897771, 101.589606`. The location page embeds this precise place; the directions buttons open the original user-supplied link.
 

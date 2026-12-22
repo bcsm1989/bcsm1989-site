@@ -69,9 +69,9 @@
    "zh": "项目效果图",
    "ja": "計画イメージ"
   },
-  "Concept dated 28 Sep 2026 · Subject to final construction design": {
-   "zh": "概念设计日期 2026年9月28日 · 以最终施工设计为准",
-   "ja": "基本構想 2026年9月28日付 · 最終的な施工設計により変更される場合があります"
+  "Design concept · Subject to final construction design": {
+   "zh": "概念设计 · 以最终施工设计为准",
+   "ja": "基本構想 · 最終的な施工設計により変更される場合があります"
   },
   "Know the project company": {
    "zh": "了解项目开发公司",
@@ -381,14 +381,6 @@
    "zh": "充电、税务发票与退款",
    "ja": "充電・税務インボイス・返金"
   },
-  "Daytime visualisation of the planned station": {
-   "zh": "规划中充电站的白天效果图",
-   "ja": "計画中の充電ステーション（昼）のイメージ"
-  },
-  "Evening visualisation of the planned station": {
-   "zh": "规划中充电站的傍晚效果图",
-   "ja": "計画中の充電ステーション（夕方）のイメージ"
-  },
   "Energy for the road ahead.": {
    "zh": "为前方旅途注入能量。",
    "ja": "この先の道のりにエネルギーを。"
@@ -405,21 +397,13 @@
    "zh": "正在建设中的充电站建筑概念：温暖的材质、通透的顶棚，以及与周边服务相连的停车区。",
    "ja": "開発中の充電ステーションの建築コンセプト。温かみのある素材、開放的な屋根、周辺サービスとつながる駐車スペースが特徴です。"
   },
-  "Daytime": {
-   "zh": "白天",
-   "ja": "昼"
-  },
-  "Evening": {
-   "zh": "傍晚",
-   "ja": "夕方"
-  },
   "PROJECT VISUALISATION": {
    "zh": "项目效果图",
    "ja": "計画イメージ"
   },
-  "Project visualisation · Preliminary concept, 28 Sep 2026 · © Mind Architects co., ltd. 2026": {
-   "zh": "项目效果图 · 初步概念设计，2026年9月28日 · © Mind Architects co., ltd. 2026",
-   "ja": "計画イメージ · 基本構想 2026年9月28日 · © Mind Architects co., ltd. 2026"
+  "Project visualisation · Design concept · © Mind Architects co., ltd. 2026": {
+   "zh": "项目效果图 · 概念设计 · © Mind Architects co., ltd. 2026",
+   "ja": "計画イメージ · 基本構想 · © Mind Architects co., ltd. 2026"
   },
   "The project is in development. These are architectural visualisations, not photographs of an operating charging station. Details may change in the final construction design.": {
    "zh": "项目仍在建设中。以上为建筑效果图，并非已运营充电站的照片，细节可能随最终施工设计而调整。",
