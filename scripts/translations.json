@@ -821,6 +821,10 @@
    "zh": "我们将在 2 个工作日内与您联系。",
    "ja": "2営業日以内にご連絡いたします。"
   },
+  "Currently open to juristic persons only · We will get back to you within 2 business days.": {
+   "zh": "目前仅接受法人申请 · 我们将在 2 个工作日内与您联系。",
+   "ja": "現在は法人のみ受け付けています · 2営業日以内にご連絡いたします。"
+  },
   "Organisation / business name": {
    "zh": "机构 / 企业名称",
    "ja": "組織名・事業者名"
@@ -832,10 +836,6 @@
   "Juristic person (company, partnership, government agency)": {
    "zh": "法人（公司、合伙企业、政府机构）",
    "ja": "法人（会社、パートナーシップ、政府機関）"
-  },
-  "Individual / shop": {
-   "zh": "个人 / 商店",
-   "ja": "個人・商店"
   },
   "Contact name": {
    "zh": "联系人姓名",
@@ -1061,9 +1061,9 @@
    "zh": "有直流充电桩",
    "ja": "DC充電器あり"
   },
-  "Individuals / shops can use Prepaid only · Postpaid requires a security deposit.": {
-   "zh": "个人 / 商店仅可选择预付（Prepaid）· 后付（Postpaid）需缴纳保证金",
-   "ja": "個人・商店はPrepaid（前払い）のみ · Postpaid（後払い）は保証金が必要です"
+  "Postpaid requires a security deposit.": {
+   "zh": "后付（Postpaid）需缴纳保证金",
+   "ja": "Postpaid（後払い）は保証金が必要です"
   },
   "Years in business": {
    "zh": "经营年限",
