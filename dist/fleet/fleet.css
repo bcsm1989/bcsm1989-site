@@ -1,14 +1,14 @@
 /* Fleet assessment page — uses tokens from /style.css */
 .fleet-hero{background:var(--dark);color:var(--paper);position:relative;overflow:hidden}
-.fleet-hero::before{content:"";position:absolute;inset:0;background:radial-gradient(60rem 30rem at 85% 20%,rgba(232,205,134,.16),transparent 60%),radial-gradient(40rem 24rem at 0 100%,rgba(118,124,96,.35),transparent 65%)}
+.fleet-hero::before{content:"";position:absolute;inset:0 0 0 45%;background:url(/assets/everflo-motif.svg) left top/cover no-repeat;opacity:.06}
 .fleet-hero-in{position:relative;display:flex;align-items:center;gap:2rem;padding-block:clamp(2.5rem,6vw,4.5rem)}
-.fleet-hero .eyebrow{color:var(--honey)}
+.fleet-hero .eyebrow{color:#C2D5EC}
 .fleet-hero h1{color:var(--paper);font-size:clamp(2rem,5vw,3.4rem);line-height:1.15;margin:.5rem 0;text-wrap:balance}
-.fleet-hero .lead{color:rgba(247,245,239,.78);max-width:40rem}
-.hero-points{margin:1.25rem 0 0;padding:0;list-style:none;display:grid;gap:.45rem;max-width:42rem;color:rgba(247,245,239,.86);font-size:.95rem}
+.fleet-hero .lead{color:#E9EAEE;max-width:40rem}
+.hero-points{margin:1.25rem 0 0;padding:0;list-style:none;display:grid;gap:.45rem;max-width:42rem;color:#E9EAEE;font-size:.95rem}
 .hero-points li{padding-left:1.4rem;position:relative}
 .hero-points li::before{content:"";position:absolute;left:0;top:.6em;width:.7rem;height:2px;background:var(--ochre)}
-.hero-bolt{flex:none;width:clamp(5rem,14vw,10rem);color:var(--ochre);margin-left:auto}
+.hero-mark{flex:none;width:clamp(9rem,20vw,16rem);height:auto;margin-left:auto}
 .fleet-wrap{max-width:46rem;padding-block:2rem 4rem}
 .steps{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:.5rem;padding:0;margin:0 0 1.25rem;font-size:.8rem;color:var(--muted)}
 .steps li{border-top:4px solid var(--line);padding-top:.5rem;display:flex;gap:.4rem;align-items:baseline;min-width:0}
@@ -40,5 +40,5 @@
 .nav .button[disabled]{opacity:.6;cursor:progress}
 .done{text-align:left}
 .alt{margin-top:1rem;text-align:center}
-@media (max-width:640px){.hero-bolt{display:none}.steps{font-size:0}.steps li span:not([lang]){font-size:.8rem}.opts:not(.stack){flex-direction:column}.nav .button{flex:1}.grow{display:none}}
+@media (max-width:640px){.fleet-hero-in{flex-direction:column-reverse;align-items:flex-start}.hero-mark{margin-left:0;width:9rem}.steps{font-size:0}.steps li span:not([lang]){font-size:.8rem}.opts:not(.stack){flex-direction:column}.nav .button{flex:1}.grow{display:none}}
 @media (prefers-reduced-motion:no-preference){.step-pane{animation:fl .25s ease-out}@keyframes fl{from{opacity:0;transform:translateY(6px)}}}

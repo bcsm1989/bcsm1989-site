@@ -46,7 +46,7 @@ ORG_LD='<script type="application/ld+json">'+json.dumps({'@context':'https://sch
 def quickbar():
     return f'<nav class="mobile-quickbar" aria-label="ติดต่อสถานี / Station quick actions"><a href="{MAP}" target="_blank" rel="noopener noreferrer">{icon("pin")}{t("นำทางมายังสถานี","Get directions")}</a><a href="tel:0825951989">{icon("phone")}{t("โทรสอบถามทีมงาน","Call the team")}</a></nav>'
 def shell(title,desc,active,body,canon='/'):
-    return f'''<!doctype html><html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} · BCSM 1989</title>{i18n.title_meta(canon,title)}<meta name="description" content="{html.escape(desc)}"><meta name="theme-color" content="#f7f5ef"><meta name="robots" content="index,follow"><link rel="canonical" href="https://bcsm1989.com{canon}"><meta property="og:url" content="https://bcsm1989.com{canon}"><meta property="og:title" content="{html.escape(title)} · BCSM 1989"><meta property="og:description" content="{html.escape(desc)}"><meta property="og:type" content="website"><link rel="icon" type="image/png" href="/assets/logo-earth.png"><link rel="stylesheet" href="/style.css"><script src="/app.js"></script>{ORG_LD if canon=="/" else ""}</head><body>{header(active)}<main id="main">{body}</main>{footer()}{quickbar()}</body></html>'''
+    return f'''<!doctype html><html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} · BCSM 1989</title>{i18n.title_meta(canon,title)}<meta name="description" content="{html.escape(desc)}"><meta name="theme-color" content="#f7f5ef"><meta name="robots" content="index,follow"><link rel="canonical" href="https://bcsm1989.com{canon}"><meta property="og:url" content="https://bcsm1989.com{canon}"><meta property="og:title" content="{html.escape(title)} · BCSM 1989"><meta property="og:description" content="{html.escape(desc)}"><meta property="og:type" content="website"><link rel="icon" type="image/png" href="/assets/logo-earth.png"><link rel="stylesheet" href="/style.css"><script src="/app.js"></script>{ORG_LD if canon=="/" else ""}</head><body{' class="everflo"' if active=="charging" else ""}>{header(active)}<main id="main">{body}</main>{footer()}{quickbar()}</body></html>'''
 def save(page,title,desc,body,active=None):
     target=DIST / page / 'index.html' if page else DIST/'index.html'
     target.parent.mkdir(parents=True,exist_ok=True)
@@ -83,7 +83,7 @@ VISIT_FAQS=[
 def visit_faq():
     return '<div class="faq">'+''.join(f'<details><summary>{t(a,b)}</summary><p>{t(c,d)}</p></details>' for a,b,c,d in VISIT_FAQS)+'</div>'
 
-CHARGE_ART=f"""<div class="charge-art" aria-label="EV charging graphic"><div class="art-top"><span>BCSM 1989</span><span>EV PROJECT</span></div><svg class="bolt-art" viewBox="0 0 200 280" fill="none" aria-hidden="true"><path d="M122 16 35 156h67l-23 108L169 120h-66l19-104Z" fill="currentColor"/></svg><div class="art-bottom"><strong>Charge. Rest. Go.</strong><span>CCS2 / DC</span></div></div>"""
+CHARGE_ART=f"""<div class="charge-art brand-art"><img src="/assets/everflo-logo.svg" alt="EverFlo" width="329" height="62"><strong lang="en">Energy Flows.<br>Journeys Flow.</strong></div>"""
 
 HOME=f"""<section class="container station-cover">
     <div class="station-spread">
@@ -162,7 +162,7 @@ for f in sorted((DIST/'fleet').rglob('index.html')):
     if f.parent==DIST/'fleet':
         page=re.sub(r'<meta name="bcsm:title:[a-z]+" content="[^"]*">','',page)
         page=page.replace('</title>','</title>'+i18n.title_meta('/fleet/','แบบประเมิน Fleet'),1)
-        page=re.sub(r'<body>.*?<main id="main">',lambda m:f'<body>{header("fleet")}<main id="main">',page,count=1,flags=re.S)
+        page=re.sub(r'<body[^>]*>.*?<main id="main">',lambda m:f'<body class="everflo">{header("fleet")}<main id="main">',page,count=1,flags=re.S)
         page=re.sub(r'</main>.*?</body>',lambda m:f'</main>{footer()}{quickbar()}</body>',page,count=1,flags=re.S)
     f.write_text(i18n.localize(page),encoding='utf-8')
 i18n.check()

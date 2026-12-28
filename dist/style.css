@@ -69,3 +69,23 @@ html[lang=zh] .eyebrow,html[lang=ja] .eyebrow{letter-spacing:.1em}
 .lang-menu button[aria-current=true]:after{content:' ✓';color:var(--ochre)}
 @media(max-width:540px){.lang-button{font-size:11px;letter-spacing:.04em;min-width:0}.lang-button .icon{width:15px;height:15px}}
 @media(min-width:541px){.service-grid.two{grid-template-columns:1fr 1fr}.service-grid.two .service-card:first-child{display:block;grid-column:auto;margin-bottom:0}.service-grid.two .service-card:first-child .index{margin-top:21px}}
+
+/* หน้าโครงการ EverFlo (/charging/ และ /fleet/) ใช้สีตาม EverFlo Brand Guideline v1.0
+   ส่วนหัว ท้ายเว็บ และหน้าอื่นเป็นแบรนด์บริษัท BCSM 1989 คงสีเดิม */
+body.everflo{background:#fff}
+body.everflo main{--paper:#fff;--white:#fff;--sand:#E9EAEE;--ink:#212222;--muted:#5D6063;--ochre:#ED6C05;--honey:#ED6C05;--olive:#5D6063;--line:#D9DBE0;--dark:#212222;color:var(--ink)}
+body.everflo main .soft-section{background:#E9EAEE}
+body.everflo main .button.gold{background:#ED6C05;border-color:#ED6C05;color:#212222}
+body.everflo main .button.gold:hover{background:#F57F1F}
+body.everflo main .eyebrow:before{width:18px;height:9px;clip-path:polygon(28% 0,100% 0,72% 100%,0 100%)}
+body.everflo main :focus-visible{outline-color:#212222}
+body.everflo main .contact-band{background:#212222;color:#fff}
+body.everflo main .contact-band :is(p,.eyebrow){color:#E9EAEE}
+.brand-art{background:linear-gradient(45deg,#ED6C05,#E59A63 38%,#D9B79F 66%,#C2D5EC)}
+.charge-art.brand-art:before{inset:0 0 0 20%;top:0;left:20%;width:auto;height:auto;transform:none;border:0;border-radius:0;background:url(/assets/everflo-motif.svg) left top/cover no-repeat;opacity:.24}
+.charge-art.brand-art:after{content:none}
+.brand-art img{position:relative;width:190px;height:auto}
+.brand-art strong{position:relative;font-size:clamp(26px,2.6vw,38px);font-weight:500;line-height:1.25;color:#212222}
+body.everflo main .project-notice{background:#E9EAEE;border-color:transparent}
+body.everflo main .project-notice>:first-child{background:#ED6C05;color:#212222}
+body.everflo main .step>span{color:#5D6063}
