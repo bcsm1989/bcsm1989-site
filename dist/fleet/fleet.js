@@ -23,7 +23,7 @@
   var LANGS=['th','en','zh','ja'];
   function say(key){return MSG[key].map(function(t,i){return '<span lang="'+LANGS[i]+'">'+t+'</span>';}).join('');}
   var form=document.getElementById('fleetForm'),panes=[].slice.call(form.querySelectorAll('.step-pane')),dots=[].slice.call(document.querySelectorAll('#steps li'));
-  var back=document.getElementById('back'),next=document.getElementById('next'),send=document.getElementById('send'),formErr=document.getElementById('formErr'),cur=0;
+  var back=document.getElementById('back'),next=document.getElementById('next'),send=document.getElementById('send'),formErr=document.getElementById('formErr'),prog=document.getElementById('fsProgress'),cur=0;
   function setErr(f,msg){var e=f.querySelector('.err');f.classList.toggle('bad',!!msg);if(e){e.innerHTML=msg?say(msg):'';e.hidden=!msg;}}
   function check(f){
     var radios=f.querySelectorAll('input[type=radio]'),boxes=f.querySelectorAll('input[type=checkbox]'),inp=f.querySelector('input:not([type=radio]):not([type=checkbox]),textarea'),msg='';
@@ -41,7 +41,8 @@
   function show(i){cur=i;panes.forEach(function(p,n){p.hidden=n!==i;});
     dots.forEach(function(d,n){d.classList.toggle('on',n===i);d.classList.toggle('past',n<i);if(n===i)d.setAttribute('aria-current','step');else d.removeAttribute('aria-current');});
     back.hidden=i===0;next.hidden=i===panes.length-1;send.hidden=i!==panes.length-1;formErr.hidden=true;
-    var h=panes[i].querySelector('h2');h.focus({preventScroll:true});document.getElementById('steps').scrollIntoView({block:'start',behavior:'smooth'});}
+    var h=panes[i].querySelector('h2');h.focus({preventScroll:true});[].forEach.call(prog.querySelectorAll('i'),function(d,n){d.classList.toggle('on',n<=i);});document.getElementById('fsCur').textContent=i+1;
+    prog.scrollIntoView({block:'start',behavior:'smooth'});}
   // ตรวจตอนกดถัดไปเท่านั้น และล้างข้อความผิดพลาดขณะพิมพ์หรือเลือก (ไม่ตรวจตอน blur เพราะหน้าจะขยับระหว่างคลิก)
   function recheck(e){var f=e.target.closest('.fld');if(f&&f.classList.contains('bad'))check(f);}
   form.addEventListener('input',recheck);form.addEventListener('change',recheck);
@@ -54,7 +55,7 @@
     body.append('entry.1169509254',CHANNEL);
     send.disabled=true;send.innerHTML=say('sending');
     fetch(ENDPOINT,{method:'POST',mode:'no-cors',body:body}).then(function(){
-      form.hidden=true;document.getElementById('steps').hidden=true;var d=document.getElementById('done');d.hidden=false;d.focus();d.scrollIntoView({block:'center'});
+      form.hidden=true;document.getElementById('steps').hidden=true;prog.hidden=true;var d=document.getElementById('done');d.hidden=false;d.focus();d.scrollIntoView({block:'center'});
     }).catch(function(){send.disabled=false;send.innerHTML=say('submit');
       formErr.innerHTML=say('failed');formErr.hidden=false;});
   });
