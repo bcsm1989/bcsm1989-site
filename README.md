@@ -9,7 +9,7 @@ This project contains a complete buildless static website. The existing domain h
 - `dist/`: complete website, ready for a static web host.
 - `dist/style.css`: warm cream, sand, ochre, walnut and olive design system, responsive layouts.
 - `dist/app.js`: language menu (Thai / English / Chinese / Japanese), mobile navigation, filtered gallery and accessible native image dialog.
-- `scripts/build.py`: generates the pages from shared components in Thai and English (`t(th, en)`), refreshes the header/footer of the hand-maintained `dist/fleet/` pages, then adds Chinese and Japanese.
+- `scripts/build.py`: generates the pages from shared components in Thai and English (`t(th, en)`), adds Chinese and Japanese, and writes forwarding pages for `/fleet/`, `/terms/`, `/privacy/` and `/delete-account/`, which now live in the everflo-site repository (everflo.app).
 - `scripts/i18n.py` + `scripts/translations.json`: Simplified Chinese and Japanese text, keyed by the English string. A new English string without a translation stops the build with a list of what is missing.
 - `source-original/`: public HTML captured from bcsm1989.com for content comparison; not part of the deployed public directory.
 - `scripts/verify.py`: validates pages, local references and preserved policy text.
@@ -20,11 +20,11 @@ Run `python scripts/build.py`, `python scripts/verify.py` and `node --check dist
 
 Thai (default), English, Simplified Chinese and Japanese. Every text is written in the HTML as `<span lang="th|en|zh|ja">`; CSS shows the active one. The visitor chooses from the globe menu in the header; the choice is remembered. A browser set to Chinese or Japanese opens in that language on the first visit. Links can force a language with `?lang=th|en|zh|ja`.
 
-To edit wording: Thai/English in `scripts/build.py` (or `dist/fleet/index.html`), Chinese/Japanese in `scripts/translations.json`, then run the build. The terms and privacy notice stay Thai-only (legally binding); English, Chinese and Japanese readers see a note saying so. Fleet form answers are still sent to Google Forms with the Thai choice values, so the scoring sheet is unaffected.
+To edit wording: Thai/English in `scripts/build.py` , Chinese/Japanese in `scripts/translations.json`, then run the build. The Fleet form, terms, privacy notice and account deletion page are edited in the everflo-site repository.
 
 ## Pages
 
-`/`, `/about/`, `/charging/`, `/around/`, `/location/`, `/support/`, `/privacy/`, `/delete-account/`.
+`/`, `/about/`, `/charging/`, `/around/`, `/location/`, `/support/`.
 
 All four original routes remain available. Privacy and account deletion page bodies are preserved verbatim in Thai and English from the live site. Published phone, email, address, tax ID and support hours were retained. Charger power, tariff, live occupancy, unverified app download links and an opening date were not invented.
 

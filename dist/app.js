@@ -21,6 +21,8 @@ function setLang(l,save){
   if(!LANGS.includes(l))return;root.lang=l;
   if(save){try{localStorage.setItem('bcsm-lang',l)}catch{}}
   const title=document.querySelector(`meta[name="bcsm:title:${l}"]`);if(title)document.title=title.content;
+  // หน้าที่ย้ายไป everflo.app แยกที่อยู่ตามภาษา
+  document.querySelectorAll('a[href^="https://everflo.app/"]').forEach(a=>{const m=a.getAttribute('href').match(/^https:\/\/everflo\.app\/(?:(?:en|zh|ja)\/)?((?:fleet|terms|privacy|delete-account)\/.*)$/);if(m)a.href='https://everflo.app/'+(l==='th'?'':l+'/')+m[1]});
   langMenu?.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-current',String(b.dataset.lang===l)));
   const pressed=sceneButtons.find(b=>b.getAttribute('aria-pressed')==='true');if(pressed&&sceneImage)sceneImage.alt=sceneAlt(pressed);
   updateCaption();if(document.getElementById('galleryStatus')?.textContent)updateStatus();

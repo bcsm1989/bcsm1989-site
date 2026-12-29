@@ -150,28 +150,25 @@ for a,b,c,d in faqs:SUPPORT+=f'<details><summary>{t(a,b)}</summary><p>{t(c,d)}</
 SUPPORT+='</div></div></section>'
 save('support','ศูนย์ช่วยเหลือ','ติดต่อ BCSM 1989 เรื่องการชาร์จ ใบกำกับภาษี คืนเงิน และการลบบัญชี',SUPPORT)
 
-# Keep the full Thai and English privacy and account deletion bodies exactly as published.
-THAI_ONLY=t('','<p class="note">This document is published in Thai, and the Thai text is the legally binding version. For questions in English, contact <a href="mailto:support@bcsm1989.com">support@bcsm1989.com</a>.</p>')
-LEGAL_CONTACT=f'<aside class="note legal-contact"><strong>{t("ติดต่อบริษัท","Contact us")}</strong><br>{t("บริษัท บีซีเอสเอ็ม 1989 จำกัด","BCSM 1989 Co., Ltd.")} · <a href="tel:0825951989">082-595-1989</a> · <a href="mailto:support@bcsm1989.com">support@bcsm1989.com</a><br>{t("เรื่องข้อมูลส่วนบุคคล","Personal data requests")}: <a href="mailto:privacy@bcsm1989.com">privacy@bcsm1989.com</a> · <a href="/delete-account/">{t("ขอลบบัญชีและข้อมูล","Delete account & data")}</a></aside>'
-for slug,title,thai_only in [('terms','ข้อกำหนดและเงื่อนไขการใช้บริการ',True),('privacy','ประกาศความเป็นส่วนตัว',True),('delete-account','ขอลบบัญชีและข้อมูล',False)]:
-    original=(ROOT/'source-original'/f'{slug}.html').read_text()
-    body=re.search(r'<main><div class="wrap">(.*?)</div></main>',original,re.S).group(1)
-    content=f'<div class="container"><article class="prose">{THAI_ONLY if thai_only else ""}{body}{LEGAL_CONTACT if thai_only else ""}</article></div>'
-    save(slug,title,f'{title} — บริษัท บีซีเอสเอ็ม 1989 จำกัด',content)
+# Fleet, terms, privacy and account deletion moved to everflo.app (29 ธ.ค. 2569).
+# The old addresses stay as forwarding pages; dist/fleet/fleet.js keeps the visitor's language and channel.
+MOVED={'terms':'ข้อกำหนดและเงื่อนไขการใช้บริการ','privacy':'ประกาศความเป็นส่วนตัว','delete-account':'ขอลบบัญชีและข้อมูล','fleet':'แบบประเมิน Fleet','fleet/line':'แบบประเมิน Fleet','fleet/fb':'แบบประเมิน Fleet','fleet/direct':'แบบประเมิน Fleet'}
+def moved(slug,title):
+    page,_,ch=slug.partition('/')
+    url=f'https://everflo.app/{page}/'
+    to=url+(f'?ch={ch}' if ch else '')
+    f=DIST/slug/'index.html';f.parent.mkdir(parents=True,exist_ok=True)
+    f.write_text(i18n.localize(f'''<!doctype html><html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>{title} — EverFlo</title><link rel="canonical" href="{url}"><script src="/fleet/fleet.js?v=2"></script><meta http-equiv="refresh" content="1; url={to}"></head><body><h1>{t('หน้านี้ย้ายไปที่ everflo.app แล้ว','This page has moved to everflo.app')}</h1><p><a href="{to}">{t('แตะที่นี่หากหน้าไม่เปลี่ยนเอง','Tap here if nothing happens')}</a></p></body></html>
+'''),encoding='utf-8')
+for slug,title in MOVED.items():moved(slug,title)
 
 (DIST/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: https://bcsm1989.com/sitemap.xml\n')
 (DIST/'CNAME').write_text('bcsm1989.com\n')
-# Hand-maintained pages (fleet assessment and its short links): refresh the shared
-# header/footer and add the Chinese/Japanese spans.
-for f in sorted((DIST/'fleet').rglob('index.html')):
+# Links to the moved pages go straight to everflo.app.
+for f in DIST.rglob('index.html'):
     page=f.read_text(encoding='utf-8')
-    if f.parent==DIST/'fleet':
-        page=re.sub(r'<meta name="bcsm:title:[a-z]+" content="[^"]*">','',page)
-        page=page.replace('</title>','</title>'+i18n.title_meta('/fleet/','แบบประเมิน Fleet'),1)
-        page=re.sub(r'<body[^>]*>.*?<main id="main">',lambda m:f'<body class="everflo">{header("fleet")}<main id="main">',page,count=1,flags=re.S)
-        page=re.sub(r'</main>.*?</body>',lambda m:f'</main>{footer()}{quickbar()}</body>',page,count=1,flags=re.S)
-    f.write_text(i18n.localize(page),encoding='utf-8')
+    f.write_text(re.sub(r'href="/(fleet|terms|privacy|delete-account)/',r'href="https://everflo.app/\1/',page),encoding='utf-8')
 i18n.check()
 security.apply()
-print('Built 9 pages. Terms, privacy and deletion bodies preserved verbatim from source-original/.')
-(DIST/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'  <url><loc>https://bcsm1989.com{u}</loc></url>\n' for u in PAGES+['/fleet/'])+'</urlset>\n')
+print(f'Built {len(PAGES)} pages and {len(MOVED)} forwarding pages to everflo.app.')
+(DIST/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'  <url><loc>https://bcsm1989.com{u}</loc></url>\n' for u in PAGES)+'</urlset>\n')
