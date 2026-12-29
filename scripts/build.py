@@ -56,7 +56,7 @@ def save(page,title,desc,body,active=None):
 def page_hero(eyebrow,th,en,lead_th,lead_en):
     return f'''<section class="page-hero container reveal"><div class="breadcrumb"><a href="/">{t('หน้าหลัก','Home')}</a><span>/</span><span>{t(th,en)}</span></div><div class="eyebrow">{eyebrow}</div><h1>{t(th,en)}</h1><p class="lead">{t(lead_th,lead_en)}</p></section>'''
 
-RENDER_CREDIT=t('ภาพจำลองโครงการ · แบบแนวคิด · © Mind Architects co., ltd. 2026','Project visualisation · Design concept · © Mind Architects co., ltd. 2026')
+RENDER_CREDIT=t('ภาพจำลองตามแบบก่อสร้าง · ฉากโดย Mind Architects · ไม่แสดงหม้อแปลงไฟฟ้า','Rendering from construction drawings · Scene by Mind Architects · Transformer not shown')
 def map_section():
     return f'''<section class="container map-section" id="map"><div class="section-top"><div><div class="eyebrow">YOUR DESTINATION</div><h2>{t('แผนที่สถานีชาร์จ','Your route to the station.')}</h2></div>{button(MAP,'นำทางมายังสถานีชาร์จ','Directions to the station','gold',True)}</div><div class="map-embed"><iframe src="{html.escape(MAP_EMBED,quote=True)}" title="แผนที่สถานีชาร์จ BCSM 1989 — Shell Khlong Rang" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div><p class="small-note">{t('หมุดสถานที่ตรงกับลิงก์ Google Maps ของสถานี หากแผนที่ไม่แสดง ให้กดปุ่มนำทางเพื่อเปิดในแอป','This is the station’s Google Maps place. If the map does not load, use the directions button to open it in Maps.')}</p></section>'''
 
